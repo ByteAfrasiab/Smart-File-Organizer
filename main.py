@@ -2,7 +2,7 @@ import os
 import shutil
 
 # Change this to False when you want real moving
-SAFE_MODE = False
+SAFE_MODE = True
 
 folder_path = "C:/Users/star/Downloads"
 
