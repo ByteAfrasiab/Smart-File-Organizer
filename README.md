@@ -1,30 +1,30 @@
 # Smart File Organizer (Python Automation Tool)
 
 ## Problem
-Downloads folders become messy and unorganized, making it difficult to find files quickly.
+Downloads folder is disorganized, and it becomes challenging to locate files efficiently.
 
 ## Solution
-This Python script automatically organizes files into categories such as Images, Documents, Videos, Audio, and Archives based on file extensions.
+The Python script automatically sorts files into specific categories such as Images, Documents, Videos, Audio, and Archives depending on their extensions.
 
 ## Features
-- Automatically scans a folder
-- Detects file types using extensions
-- Sorts files into categorized folders
-- Creates folders automatically if they don’t exist
-- Safe Mode to test without moving files
-- Error handling for file operations
+- Auto-folder scanning feature
+- Identification of file types through extensions
+- Sorting of files into categorized folders
+- Automatic creation of folders if they don't exist
+- Safe Mode - run without moving files
+- Error handling
 
 ## Tech Stack
 - Python
 - OS Module
 - Shutil Module
 
-## How It Works
-1. Scans the target folder
-2. Reads each file extension
-3. Matches extension with predefined categories
-4. Moves file to correct folder
+## Workflow
+1. Folder scanning
+2. File extension identification
+3. Matching file extension to specific categories
+4. Moving file to right folder
 
-## How to Run
+## How to run
 ```bash
 python main.py
